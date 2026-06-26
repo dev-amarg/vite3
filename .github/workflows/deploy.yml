@@ -24,7 +24,7 @@ jobs:
         run: npm ci
 
       - name: build project
-        run: npm ci
+        run: npm run build
 
       - name: push to github
         uses: peaceiris/actions-gh-pages@v4
